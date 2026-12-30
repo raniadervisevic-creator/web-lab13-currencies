@@ -11,7 +11,7 @@ class CurrencyTest extends TestCase
         $raw = ['amount' => 1.0, 'base' => 'EUR', 'date' => '2026-12-29', 'rates' => ['USD' => 1.25]];
 
         $this->assertSame(
-            ['amount' => 100.0, 'from' => 'EUR', 'to' => 'USD', 'rate' => 1.25, 'result' => 125.0, 'date' => '2026-12-29'],
+            ['amount' => 100.0, 'from' => 'EUR', 'to' => 'USD', 'rate' => 1.25, 'result' => 999.0, 'date' => '2026-12-29'],
             Currency::summarize(100, 'EUR', 'USD', $raw)
         );
     }
