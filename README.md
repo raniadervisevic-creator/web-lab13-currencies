@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/raniadervisevic-creator/web-lab13-currencies/actions/workflows/ci.yml/badge.svg)
 
-**Live:** (added after the first deployment)
+**Live:** https://web-lab13-currencies-production.up.railway.app
 
 Converts an amount between EUR, USD, GBP, CHF and TRY. The page calls our own PHP endpoint, and the endpoint gets the daily rate from the public API [Frankfurter](https://frankfurter.dev/) (no key needed).
 
@@ -24,4 +24,6 @@ vendor/bin/phpunit                   # the unit tests
 
 ## Red run (not deployed)
 
-(added after Task 5)
+https://github.com/raniadervisevic-creator/web-lab13-currencies/actions/runs/52771601330
+
+Commit `2dc509b` broke a test on purpose. The CI run failed, Railway skipped the deployment, and `/api/health.php` still showed the old commit `44dead1`.
